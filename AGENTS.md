@@ -23,6 +23,7 @@ Recettes Familiales is a family-recipe cookbook web app built with React 19, Typ
 - `public/data/recipes/index.json` — array of recipe summaries
 - `public/data/recipes/{slug}.json` — full recipe detail
 - `public/images/recipes/{slug}/cover.{jpg,svg}` — cover image
+- `public/data/comments/{slug}.json` — reader tips/comments (`RecipeComment[]`, optional; a 404 means none)
 
 ### Schema invariants
 
@@ -59,6 +60,10 @@ Per-model choices (configurable via env vars on the workflow):
 - `MISTRAL_MODEL_TEXT` — default `mistral-small-latest` (structured extraction, translation)
 
 Secrets required: `MISTRAL_API_KEY`. Optional: `UNSPLASH_ACCESS_KEY`.
+
+## Reader tips & comments
+
+`src/components/RecipeComments.tsx` (on `RecipePage`) lists `public/data/comments/{slug}.json`, with tips first, and links to the issue form `.github/ISSUE_TEMPLATE/commentaire.yml` with `recette={slug}` pre-filled (`src/lib/comments.ts`). Issues labelled `recipe-comment` trigger `.github/workflows/add-comment.yml` → `scripts/add-comment.mjs` (parsing/validation in `scripts/lib/comments.mjs`; name required, ≤ 60 chars; message ≤ 2000 chars). The workflow commits straight to `main`, dispatches `deploy.yml` (a `GITHUB_TOKEN` push triggers nothing else), replies on the issue and closes it. Editing the issue updates the entry, since entries are keyed by issue number. The form headings and `HEADINGS` in `scripts/lib/comments.mjs` must stay in sync.
 
 ## Known gaps
 

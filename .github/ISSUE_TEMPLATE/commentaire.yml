@@ -1,0 +1,41 @@
+name: "Conseil ou commentaire sur une recette"
+description: "Partagez une astuce, un ajustement ou un avis sur une recette. Il apparaîtra sur la page de la recette."
+title: "[Commentaire] "
+labels: ["recipe-comment"]
+body:
+  - type: input
+    id: recette
+    attributes:
+      label: Recette
+      description: "Identifiant de la recette (rempli automatiquement depuis le site, ne pas modifier)."
+      placeholder: "ex. tarte-aux-pommes"
+    validations:
+      required: true
+
+  - type: input
+    id: nom
+    attributes:
+      label: Votre nom
+      description: "Affiché à côté de votre message."
+      placeholder: "ex. Mamie Jeanne"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - "Conseil (astuce, ajustement de la recette)"
+        - "Commentaire"
+      default: 0
+    validations:
+      required: true
+
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+      description: "Ex. « 10 min de cuisson en plus dans mon four », « moitié moins de sucre, c'est parfait »…"
+    validations:
+      required: true

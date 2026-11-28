@@ -132,5 +132,13 @@
     "Facile": "Easy",
     "Moyen": "Medium",
     "Difficile": "Hard"
+  },
+  "comments": {
+    "title": "Your tips & comments",
+    "add": "Leave a tip",
+    "tip": "Tip",
+    "comment": "Comment",
+    "empty": "No tips yet. Did you tweak this recipe? Share it!",
+    "howItWorks": "The form opens on GitHub (free account required). Enter your name; your message shows up here a minute or two after posting."
   }
 }

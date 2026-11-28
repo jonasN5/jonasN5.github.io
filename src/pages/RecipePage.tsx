@@ -6,6 +6,7 @@ import { ArrowLeft, Clock, CookingPot, Users, ChefHat, UtensilsCrossed, Printer,
 import { motion, useMotionValue, useTransform, useReducedMotion, type Variants } from "motion/react"
 import { Badge } from "@/components/ui/badge"
 import { Skeleton } from "@/components/ui/skeleton"
+import { RecipeComments } from "@/components/RecipeComments"
 import { localizeRecipeDetail } from "@/lib/localize"
 import type { RecipeDetail } from "@/types/recipe"
 
@@ -721,6 +722,9 @@ export function RecipePage() {
           </div>
         </section>
       )}
+
+      {/* Reader tips & comments */}
+      {slug && <RecipeComments slug={slug} title={recipe.title} />}
 
       {/* Source Card */}
       {recipe.source && (

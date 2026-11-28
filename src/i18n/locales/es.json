@@ -132,5 +132,13 @@
     "Facile": "Fácil",
     "Moyen": "Medio",
     "Difficile": "Difícil"
+  },
+  "comments": {
+    "title": "Vuestros consejos y comentarios",
+    "add": "Dejar un consejo",
+    "tip": "Consejo",
+    "comment": "Comentario",
+    "empty": "Aún no hay consejos. ¿Has ajustado esta receta? ¡Compártelo!",
+    "howItWorks": "El formulario se abre en GitHub (se necesita una cuenta gratuita). Indica tu nombre; tu mensaje aparecerá aquí uno o dos minutos después de enviarlo."
   }
 }

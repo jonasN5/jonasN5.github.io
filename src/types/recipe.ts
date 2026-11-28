@@ -59,3 +59,14 @@ export interface RecipeDetail extends RecipeSummary {
   originalSource?: RecipeOriginalSource
   translations?: { [lang: string]: RecipeTranslation }
 }
+
+/** Tip or comment left by a reader (public/data/comments/{slug}.json), via the commentaire.yml issue form. */
+export interface RecipeComment {
+  /** GitHub issue number it came from */
+  id: number
+  kind: "tip" | "comment"
+  name: string
+  text: string
+  /** ISO date */
+  date: string
+}

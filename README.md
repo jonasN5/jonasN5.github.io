@@ -6,6 +6,8 @@ A warm, simple website to gather the recipes we've collected over the years — 
 
 New recipes are submitted through a single GitHub issue form, **Recette (texte)**, with just two fields: paste the recipe text, and optionally drop in a photo of the dish (used as the cover image). A GitHub Action picks up the issue, calls **Mistral AI** to extract the recipe, generate filter metadata and translate it into German, English and Spanish (with French as the source), then opens a pull request with the generated JSON.
 
+Each recipe page also has a **tips & comments** section, since recipes often need tweaking. The « Laisser un conseil » button opens a short issue form (**Conseil ou commentaire**): the person's name (required), Tip or Comment, and the message. A GitHub Action saves the entry to `public/data/comments/{slug}.json`, redeploys the site and closes the issue, and the entry appears on the recipe page within a minute or two. Posting needs a free GitHub account. To remove an entry, delete it from that JSON file.
+
 <details>
 <summary>Tech details</summary>
 

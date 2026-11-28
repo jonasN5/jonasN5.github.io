@@ -1,0 +1,77 @@
+name: Add recipe comment
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+# One at a time: every run commits to main.
+concurrency:
+  group: recipe-comments
+  cancel-in-progress: false
+
+jobs:
+  add-comment:
+    if: contains(github.event.issue.labels.*.name, 'recipe-comment')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Save comment
+        id: save
+        run: node scripts/add-comment.mjs
+
+      - name: Commit, push and redeploy
+        if: steps.save.outputs.status == 'ok'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          SLUG: ${{ steps.save.outputs.slug }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/data/comments
+          if git diff --cached --quiet; then
+            echo "No change (comment already saved)."
+            exit 0
+          fi
+          git commit -m "chore(comments): $SLUG — #$ISSUE_NUMBER"
+          pushed=false
+          for _ in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then pushed=true; break; fi
+            sleep 5
+          done
+          [ "$pushed" = true ] || { echo "Push failed after 3 attempts"; exit 1; }
+          # Pushes made with GITHUB_TOKEN don't trigger other workflows: start the deploy explicitly.
+          gh workflow run deploy.yml --ref main
+
+      - name: Reply and close
+        if: steps.save.outputs.status == 'ok'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          SLUG: ${{ steps.save.outputs.slug }}
+          KIND: ${{ steps.save.outputs.kind }}
+          ACTION: ${{ github.event.action }}
+        run: |
+          if [ "$KIND" = "tip" ]; then what="Votre conseil"; else what="Votre commentaire"; fi
+          if [ "$ACTION" = "edited" ]; then verb="a été mis à jour"; else verb="a été ajouté"; fi
+          gh issue comment "$ISSUE_NUMBER" --body "Merci ! $what $verb à la recette : https://jonasn5.github.io/#/recipe/$SLUG (visible d'ici une à deux minutes). Pour le modifier, éditez cette issue."
+          gh issue close "$ISSUE_NUMBER" --reason completed
+
+      - name: Explain the problem
+        if: steps.save.outputs.status == 'invalid'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          MESSAGE: ${{ steps.save.outputs.message }}
+        run: |
+          gh issue comment "$ISSUE_NUMBER" --body "$MESSAGE Modifiez cette issue pour réessayer."
