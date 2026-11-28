@@ -135,10 +135,28 @@
   },
   "comments": {
     "title": "Vuestros consejos y comentarios",
-    "add": "Dejar un consejo",
     "tip": "Consejo",
     "comment": "Comentario",
-    "empty": "Aún no hay consejos. ¿Has ajustado esta receta? ¡Compártelo!",
-    "howItWorks": "El formulario se abre en GitHub (se necesita una cuenta gratuita). Indica tu nombre; tu mensaje aparecerá aquí uno o dos minutos después de enviarlo."
+    "empty": "Aún no hay consejos. ¿Has ajustado esta receta? ¡Compártelo abajo!",
+    "loadError": "No se pueden cargar los comentarios ahora mismo.",
+    "formTitle": "Deja un consejo o un comentario",
+    "kind": "Tipo",
+    "name": "Tu nombre",
+    "namePlaceholder": "p. ej. Abuela Carmen",
+    "message": "Mensaje",
+    "tipPlaceholder": "p. ej. 10 min más en mi horno, la mitad de azúcar…",
+    "commentPlaceholder": "p. ej. ¡Un éxito en casa!",
+    "submit": "Publicar",
+    "sending": "Enviando…",
+    "thanks": "¡Gracias! Tu mensaje está publicado.",
+    "errors": {
+      "name_required": "Indica tu nombre, por favor.",
+      "name_too_long": "El nombre es demasiado largo (máx. 60 caracteres).",
+      "text_required": "El mensaje está vacío.",
+      "text_too_long": "El mensaje es demasiado largo (máx. 2000 caracteres).",
+      "rate_limited": "Demasiados mensajes ahora mismo, inténtalo dentro de una hora.",
+      "bad_slug": "Receta desconocida.",
+      "network": "El envío ha fallado. Comprueba tu conexión e inténtalo de nuevo."
+    }
   }
 }

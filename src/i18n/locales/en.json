@@ -135,10 +135,28 @@
   },
   "comments": {
     "title": "Your tips & comments",
-    "add": "Leave a tip",
     "tip": "Tip",
     "comment": "Comment",
-    "empty": "No tips yet. Did you tweak this recipe? Share it!",
-    "howItWorks": "The form opens on GitHub (free account required). Enter your name; your message shows up here a minute or two after posting."
+    "empty": "No tips yet. Did you tweak this recipe? Share it below!",
+    "loadError": "Comments can't be loaded right now.",
+    "formTitle": "Leave a tip or a comment",
+    "kind": "Type",
+    "name": "Your name",
+    "namePlaceholder": "e.g. Grandma Jane",
+    "message": "Message",
+    "tipPlaceholder": "e.g. 10 more minutes in my oven, half the sugar…",
+    "commentPlaceholder": "e.g. A hit at home!",
+    "submit": "Post",
+    "sending": "Sending…",
+    "thanks": "Thanks! Your message is posted.",
+    "errors": {
+      "name_required": "Please enter your name.",
+      "name_too_long": "Name is too long (60 characters max).",
+      "text_required": "The message is empty.",
+      "text_too_long": "Message is too long (2000 characters max).",
+      "rate_limited": "Too many messages right now, try again in an hour.",
+      "bad_slug": "Unknown recipe.",
+      "network": "Sending failed. Check your connection and try again."
+    }
   }
 }

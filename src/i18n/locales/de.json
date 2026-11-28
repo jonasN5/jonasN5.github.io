@@ -135,10 +135,28 @@
   },
   "comments": {
     "title": "Eure Tipps & Kommentare",
-    "add": "Tipp hinterlassen",
     "tip": "Tipp",
     "comment": "Kommentar",
-    "empty": "Noch keine Tipps. Hast du das Rezept angepasst? Teile es!",
-    "howItWorks": "Das Formular öffnet sich auf GitHub (kostenloses Konto nötig). Gib deinen Namen an; deine Nachricht erscheint hier ein bis zwei Minuten nach dem Absenden."
+    "empty": "Noch keine Tipps. Hast du das Rezept angepasst? Teile es unten!",
+    "loadError": "Kommentare können gerade nicht geladen werden.",
+    "formTitle": "Tipp oder Kommentar hinterlassen",
+    "kind": "Art",
+    "name": "Dein Name",
+    "namePlaceholder": "z. B. Oma Hilde",
+    "message": "Nachricht",
+    "tipPlaceholder": "z. B. 10 Min. länger in meinem Ofen, halb so viel Zucker…",
+    "commentPlaceholder": "z. B. Ein Erfolg zu Hause!",
+    "submit": "Veröffentlichen",
+    "sending": "Wird gesendet…",
+    "thanks": "Danke! Deine Nachricht ist veröffentlicht.",
+    "errors": {
+      "name_required": "Bitte gib deinen Namen an.",
+      "name_too_long": "Der Name ist zu lang (max. 60 Zeichen).",
+      "text_required": "Die Nachricht ist leer.",
+      "text_too_long": "Die Nachricht ist zu lang (max. 2000 Zeichen).",
+      "rate_limited": "Gerade zu viele Nachrichten, versuche es in einer Stunde erneut.",
+      "bad_slug": "Unbekanntes Rezept.",
+      "network": "Senden fehlgeschlagen. Prüfe deine Verbindung und versuche es erneut."
+    }
   }
 }

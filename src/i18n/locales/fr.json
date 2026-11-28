@@ -135,10 +135,28 @@
   },
   "comments": {
     "title": "Vos conseils & commentaires",
-    "add": "Laisser un conseil",
     "tip": "Conseil",
     "comment": "Commentaire",
-    "empty": "Pas encore de conseil. Vous avez ajusté cette recette ? Partagez-le !",
-    "howItWorks": "Le formulaire s'ouvre sur GitHub (compte gratuit requis). Indiquez votre nom ; votre message apparaît ici une à deux minutes après l'envoi."
+    "empty": "Pas encore de conseil. Vous avez ajusté cette recette ? Partagez-le ci-dessous !",
+    "loadError": "Impossible de charger les commentaires pour le moment.",
+    "formTitle": "Laisser un conseil ou un commentaire",
+    "kind": "Type",
+    "name": "Votre nom",
+    "namePlaceholder": "ex. Mamie Jeanne",
+    "message": "Message",
+    "tipPlaceholder": "ex. 10 min de cuisson en plus dans mon four, moitié moins de sucre…",
+    "commentPlaceholder": "ex. Un succès à la maison !",
+    "submit": "Publier",
+    "sending": "Envoi…",
+    "thanks": "Merci ! Votre message est publié.",
+    "errors": {
+      "name_required": "Merci d'indiquer votre nom.",
+      "name_too_long": "Le nom est trop long (60 caractères max).",
+      "text_required": "Le message est vide.",
+      "text_too_long": "Le message est trop long (2000 caractères max).",
+      "rate_limited": "Trop de messages en ce moment, réessayez dans une heure.",
+      "bad_slug": "Recette inconnue.",
+      "network": "L'envoi a échoué. Vérifiez votre connexion et réessayez."
+    }
   }
 }

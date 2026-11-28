@@ -724,7 +724,7 @@ export function RecipePage() {
       )}
 
       {/* Reader tips & comments */}
-      {slug && <RecipeComments slug={slug} title={recipe.title} />}
+      {slug && <RecipeComments slug={slug} />}
 
       {/* Source Card */}
       {recipe.source && (

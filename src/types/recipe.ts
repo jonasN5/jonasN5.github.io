@@ -60,10 +60,9 @@ export interface RecipeDetail extends RecipeSummary {
   translations?: { [lang: string]: RecipeTranslation }
 }
 
-/** Tip or comment left by a reader (public/data/comments/{slug}.json), via the commentaire.yml issue form. */
+/** Tip or comment left by a reader (stored in a Google Sheet via google-apps-script/Code.gs). */
 export interface RecipeComment {
-  /** GitHub issue number it came from */
-  id: number
+  id: string
   kind: "tip" | "comment"
   name: string
   text: string

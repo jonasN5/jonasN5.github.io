@@ -6,7 +6,7 @@ A warm, simple website to gather the recipes we've collected over the years — 
 
 New recipes are submitted through a single GitHub issue form, **Recette (texte)**, with just two fields: paste the recipe text, and optionally drop in a photo of the dish (used as the cover image). A GitHub Action picks up the issue, calls **Mistral AI** to extract the recipe, generate filter metadata and translate it into German, English and Spanish (with French as the source), then opens a pull request with the generated JSON.
 
-Each recipe page also has a **tips & comments** section, since recipes often need tweaking. The « Laisser un conseil » button opens a short issue form (**Conseil ou commentaire**): the person's name (required), Tip or Comment, and the message. A GitHub Action saves the entry to `public/data/comments/{slug}.json`, redeploys the site and closes the issue, and the entry appears on the recipe page within a minute or two. Posting needs a free GitHub account. To remove an entry, delete it from that JSON file.
+Each recipe page also has a **tips & comments** section, since recipes often need tweaking. Visitors fill in a small form right on the page: their name (required), Tip or Comment, and the message. No account or login is needed. Entries are stored in a Google Sheet through a Google Apps Script web app (`google-apps-script/Code.gs`) and appear immediately. To moderate, delete the row or set `visible` to `FALSE`. See [Comments setup](#comments-setup).
 
 <details>
 <summary>Tech details</summary>
@@ -36,6 +36,16 @@ Two GitHub Actions secrets drive the recipe intake pipeline:
 
 - `MISTRAL_API_KEY` (required) — create one at <https://console.mistral.ai/> and set it with `gh secret set MISTRAL_API_KEY`.
 - `UNSPLASH_ACCESS_KEY` (optional) — if provided, the pipeline will search Unsplash for a cover photo; otherwise it falls back to a placeholder.
+
+## Comments setup
+
+1. Create a Google Sheet (any name) → **Extensions → Apps Script**.
+2. Replace the editor contents with `google-apps-script/Code.gs`, then save.
+3. Select the `setup` function and click **Run**. This creates the « Commentaires » tab and asks you to authorise the script.
+4. **Deploy → New deployment → Web app**, with **Execute as: Me** and **Who has access: Anyone**. Copy the `/exec` URL.
+5. Set `COMMENTS_API_URL` in `src/lib/comments.ts` to that URL and push. The section stays hidden while the URL is empty.
+
+After changing the script: **Deploy → Manage deployments → Edit → Version: New version**. This keeps the same URL.
 
 ## License
 
