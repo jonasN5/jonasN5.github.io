@@ -1,0 +1,207 @@
+{
+  "slug": "pain-aux-noix-de-jonas",
+  "title": "Pain aux noix de Jonas",
+  "description": "Un pain aux noix maison sans pétrissage : on mélange, on verse la pâte dans un moule huilé (idéalement en fonte), on laisse monter et on enfourne. Résultat : une croûte croustillante et une mie généreuse en noix.",
+  "prepTime": 10,
+  "cookTime": 40,
+  "servings": 8,
+  "difficulty": "Facile",
+  "category": "Pains",
+  "tags": [
+    "pain",
+    "pain-maison",
+    "noix",
+    "sans-pétrissage",
+    "cuisson-au-four",
+    "végétarien",
+    "végétalien",
+    "facile-a-preparer",
+    "familial"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "500 g de farine",
+        "350 à 400 ml d'eau",
+        "1/2 cube de levure de boulanger fraîche",
+        "Sel",
+        "140 à 180 g de noix écrasées",
+        "Huile de tournesol (pour le moule)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Huilez un moule à pain, de préférence en fonte, à l'huile de tournesol. L'huile évite que le pain accroche et donne une croûte croustillante."
+    },
+    {
+      "text": "Mélangez la farine, l'eau, la levure, le sel et les noix écrasées jusqu'à obtenir une pâte homogène. À ce stade, la pâte est plutôt liquide : c'est normal."
+    },
+    {
+      "text": "Versez la pâte dans le moule."
+    },
+    {
+      "text": "Laissez monter pendant 2 heures."
+    },
+    {
+      "text": "Enfournez à 180 °C pendant 40 minutes."
+    }
+  ],
+  "tips": [
+    "Plus vous mettez d'eau (jusqu'à 400 ml), plus le pain sera aéré.",
+    "Un moule en fonte donne la meilleure croûte."
+  ],
+  "source": "Recette maison de Jonas.",
+  "images": {
+    "cover": "images/recipes/pain-aux-noix-de-jonas/placeholder.svg",
+    "web": "images/recipes/pain-aux-noix-de-jonas/placeholder.svg"
+  },
+  "stepCount": 5,
+  "ingredientCount": 6,
+  "translations": {
+    "en": {
+      "title": "Jonas's Walnut Bread",
+      "description": "A no-knead homemade walnut bread: mix, pour the dough into an oiled tin (ideally cast iron), let it rise and bake. The result is a crispy crust and a crumb packed with walnuts.",
+      "tags": [
+        "bread",
+        "homemade-bread",
+        "walnuts",
+        "no-knead",
+        "oven-baked",
+        "vegetarian",
+        "vegan",
+        "easy-to-prepare",
+        "family-friendly"
+      ],
+      "ingredients": [
+        {
+          "items": [
+            "500 g flour",
+            "350 to 400 ml water",
+            "1/2 cube fresh baker's yeast",
+            "Salt",
+            "140 to 180 g crushed walnuts",
+            "Sunflower oil (for the tin)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Oil a loaf tin, ideally cast iron, with sunflower oil. The oil keeps the bread from sticking and gives a crispy crust."
+        },
+        {
+          "text": "Mix the flour, water, yeast, salt and crushed walnuts until the dough is even. At this stage the dough is fairly runny: that's normal."
+        },
+        {
+          "text": "Pour the dough into the tin."
+        },
+        {
+          "text": "Leave to rise for 2 hours."
+        },
+        {
+          "text": "Bake at 180 °C for 40 minutes."
+        }
+      ],
+      "tips": [
+        "The more water you use (up to 400 ml), the airier the bread.",
+        "A cast-iron tin gives the best crust."
+      ]
+    },
+    "de": {
+      "title": "Jonas' Walnussbrot",
+      "description": "Ein selbstgebackenes Walnussbrot ohne Kneten: verrühren, den Teig in eine geölte Form (am besten aus Gusseisen) gießen, gehen lassen und backen. Das Ergebnis: eine knusprige Kruste und eine Krume voller Walnüsse.",
+      "tags": [
+        "brot",
+        "selbstgebackenes-brot",
+        "walnüsse",
+        "ohne-kneten",
+        "backofen",
+        "vegetarisch",
+        "vegan",
+        "einfach-zubereiten",
+        "familienfreundlich"
+      ],
+      "ingredients": [
+        {
+          "items": [
+            "500 g Mehl",
+            "350 bis 400 ml Wasser",
+            "1/2 Würfel frische Hefe",
+            "Salz",
+            "140 bis 180 g gehackte Walnüsse",
+            "Sonnenblumenöl (für die Form)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Eine Brotform, am besten aus Gusseisen, mit Sonnenblumenöl einfetten. Das Öl verhindert das Ankleben und sorgt für eine knusprige Kruste."
+        },
+        {
+          "text": "Mehl, Wasser, Hefe, Salz und gehackte Walnüsse verrühren, bis der Teig gleichmäßig ist. In diesem Stadium ist der Teig eher flüssig: Das ist normal."
+        },
+        {
+          "text": "Den Teig in die Form gießen."
+        },
+        {
+          "text": "2 Stunden gehen lassen."
+        },
+        {
+          "text": "40 Minuten bei 180 °C backen."
+        }
+      ],
+      "tips": [
+        "Je mehr Wasser (bis zu 400 ml), desto luftiger wird das Brot.",
+        "Eine Gusseisenform ergibt die beste Kruste."
+      ]
+    },
+    "es": {
+      "title": "Pan de nueces de Jonas",
+      "description": "Un pan de nueces casero sin amasado: se mezcla, se vierte la masa en un molde engrasado (idealmente de hierro fundido), se deja levar y se hornea. El resultado: una corteza crujiente y una miga llena de nueces.",
+      "tags": [
+        "pan",
+        "pan-casero",
+        "nueces",
+        "sin-amasado",
+        "cocción-al-horno",
+        "vegetariano",
+        "vegano",
+        "fácil-de-preparar",
+        "familiar"
+      ],
+      "ingredients": [
+        {
+          "items": [
+            "500 g de harina",
+            "350 a 400 ml de agua",
+            "1/2 cubo de levadura fresca de panadería",
+            "Sal",
+            "140 a 180 g de nueces machacadas",
+            "Aceite de girasol (para el molde)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Engrase un molde para pan, preferiblemente de hierro fundido, con aceite de girasol. El aceite evita que el pan se pegue y da una corteza crujiente."
+        },
+        {
+          "text": "Mezcle la harina, el agua, la levadura, la sal y las nueces machacadas hasta obtener una masa homogénea. En esta fase la masa es bastante líquida: es normal."
+        },
+        {
+          "text": "Vierta la masa en el molde."
+        },
+        {
+          "text": "Deje levar durante 2 horas."
+        },
+        {
+          "text": "Hornee a 180 °C durante 40 minutos."
+        }
+      ],
+      "tips": [
+        "Cuanta más agua (hasta 400 ml), más aireado quedará el pan.",
+        "Un molde de hierro fundido da la mejor corteza."
+      ]
+    }
+  }
+}

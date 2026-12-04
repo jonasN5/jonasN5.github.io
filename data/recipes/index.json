@@ -1,5 +1,79 @@
 [
   {
+    "slug": "pain-aux-noix-de-jonas",
+    "title": "Pain aux noix de Jonas",
+    "description": "Un pain aux noix maison sans pétrissage : on mélange, on verse la pâte dans un moule huilé (idéalement en fonte), on laisse monter et on enfourne. Résultat : une croûte croustillante et une mie généreuse en noix.",
+    "images": {
+      "cover": "images/recipes/pain-aux-noix-de-jonas/placeholder.svg",
+      "web": "images/recipes/pain-aux-noix-de-jonas/placeholder.svg"
+    },
+    "prepTime": 10,
+    "cookTime": 40,
+    "servings": 8,
+    "difficulty": "Facile",
+    "category": "Pains",
+    "tags": [
+      "pain",
+      "pain-maison",
+      "noix",
+      "sans-pétrissage",
+      "cuisson-au-four",
+      "végétarien",
+      "végétalien",
+      "facile-a-preparer",
+      "familial"
+    ],
+    "stepCount": 5,
+    "ingredientCount": 6,
+    "translations": {
+      "en": {
+        "title": "Jonas's Walnut Bread",
+        "description": "A no-knead homemade walnut bread: mix, pour the dough into an oiled tin (ideally cast iron), let it rise and bake. The result is a crispy crust and a crumb packed with walnuts.",
+        "tags": [
+          "bread",
+          "homemade-bread",
+          "walnuts",
+          "no-knead",
+          "oven-baked",
+          "vegetarian",
+          "vegan",
+          "easy-to-prepare",
+          "family-friendly"
+        ]
+      },
+      "de": {
+        "title": "Jonas' Walnussbrot",
+        "description": "Ein selbstgebackenes Walnussbrot ohne Kneten: verrühren, den Teig in eine geölte Form (am besten aus Gusseisen) gießen, gehen lassen und backen. Das Ergebnis: eine knusprige Kruste und eine Krume voller Walnüsse.",
+        "tags": [
+          "brot",
+          "selbstgebackenes-brot",
+          "walnüsse",
+          "ohne-kneten",
+          "backofen",
+          "vegetarisch",
+          "vegan",
+          "einfach-zubereiten",
+          "familienfreundlich"
+        ]
+      },
+      "es": {
+        "title": "Pan de nueces de Jonas",
+        "description": "Un pan de nueces casero sin amasado: se mezcla, se vierte la masa en un molde engrasado (idealmente de hierro fundido), se deja levar y se hornea. El resultado: una corteza crujiente y una miga llena de nueces.",
+        "tags": [
+          "pan",
+          "pan-casero",
+          "nueces",
+          "sin-amasado",
+          "cocción-al-horno",
+          "vegetariano",
+          "vegano",
+          "fácil-de-preparar",
+          "familiar"
+        ]
+      }
+    }
+  },
+  {
     "slug": "burgers-de-jonas",
     "title": "Burgers de Jonas",
     "description": "Des burgers 100 % maison : buns au sésame cuits dans des cercles, sauce ketchup-mayo à l'ail et au paprika, steaks smashés bien croustillants, fromage fondu et crudités en fines tranches.",
