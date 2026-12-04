@@ -1,5 +1,83 @@
 [
   {
+    "slug": "burgers-de-jonas",
+    "title": "Burgers de Jonas",
+    "description": "Des burgers 100 % maison : buns briochés au sésame cuits dans des cercles, sauce ketchup-mayo à l'ail et au paprika, steaks smashés bien croustillants, fromage fondu et crudités en fines tranches.",
+    "images": {
+      "cover": "images/recipes/burgers-de-jonas/placeholder.svg",
+      "web": "images/recipes/burgers-de-jonas/placeholder.svg"
+    },
+    "prepTime": 40,
+    "cookTime": 25,
+    "servings": 8,
+    "difficulty": "Moyen",
+    "category": "Plats",
+    "tags": [
+      "burger",
+      "pain-maison",
+      "sauce-maison",
+      "smash-burger",
+      "fromage",
+      "sésame",
+      "viande",
+      "plat-principal",
+      "cuisson-au-four",
+      "familial"
+    ],
+    "stepCount": 12,
+    "ingredientCount": 22,
+    "translations": {
+      "en": {
+        "title": "Jonas's Burgers",
+        "description": "Fully homemade burgers: sesame buns baked in rings, a garlic-and-paprika ketchup-mayo sauce, crispy smashed patties, melted cheese and thinly sliced vegetables.",
+        "tags": [
+          "burger",
+          "homemade-bread",
+          "homemade-sauce",
+          "smash-burger",
+          "cheese",
+          "sesame",
+          "meat",
+          "main-dish",
+          "oven-baked",
+          "family-friendly"
+        ]
+      },
+      "de": {
+        "title": "Jonas' Burger",
+        "description": "Burger komplett selbst gemacht: Sesam-Buns aus dem Backring, Ketchup-Mayo-Sauce mit Knoblauch und Paprika, knusprige Smash-Patties, geschmolzener Käse und fein geschnittenes Gemüse.",
+        "tags": [
+          "burger",
+          "selbstgebackenes-brot",
+          "hausgemachte-sauce",
+          "smash-burger",
+          "käse",
+          "sesam",
+          "fleisch",
+          "hauptgericht",
+          "backofen",
+          "familienfreundlich"
+        ]
+      },
+      "es": {
+        "title": "Hamburguesas de Jonas",
+        "description": "Hamburguesas totalmente caseras: panecillos de sésamo horneados en aros, salsa de kétchup y mayonesa con ajo y pimentón, carne smash bien crujiente, queso fundido y verduras en láminas finas.",
+        "tags": [
+          "hamburguesa",
+          "pan-casero",
+          "salsa-casera",
+          "smash-burger",
+          "queso",
+          "sésamo",
+          "carne",
+          "plato-principal",
+          "cocción-al-horno",
+          "familiar"
+        ]
+      }
+    }
+  },
+  {
     "slug": "poulet-entier-a-la-moutarde-et-chou-fleur-roti",
     "title": "Poulet entier à la moutarde et chou-fleur rôti",
     "description": "Un poulet entier savoureux enrobé d'une marinade à la moutarde, accompagné de chou-fleur rôti pour un repas complet et gourmand. La cuisson en deux temps assure une viande tendre et une peau croustillante.",
