@@ -1,0 +1,427 @@
+{
+  "slug": "burgers-de-jonas",
+  "title": "Burgers de Jonas",
+  "description": "Des burgers 100 % maison : buns briochés au sésame cuits dans des cercles, sauce ketchup-mayo à l'ail et au paprika, steaks smashés bien croustillants, fromage fondu et crudités en fines tranches.",
+  "prepTime": 40,
+  "cookTime": 25,
+  "servings": 8,
+  "difficulty": "Moyen",
+  "category": "Plats",
+  "tags": [
+    "burger",
+    "pain-maison",
+    "sauce-maison",
+    "smash-burger",
+    "fromage",
+    "sésame",
+    "viande",
+    "plat-principal",
+    "cuisson-au-four",
+    "familial"
+  ],
+  "ingredients": [
+    {
+      "group": "Pour les buns",
+      "items": [
+        "500 g de farine blanche",
+        "1/2 cube de levure fraîche",
+        "200 ml de lait",
+        "100 ml d'eau",
+        "Sel",
+        "50 g de beurre fondu (optionnel)",
+        "Huile de tournesol (pour le plateau et les cercles)",
+        "1 jaune d'œuf",
+        "Graines de sésame"
+      ]
+    },
+    {
+      "group": "Pour la sauce",
+      "items": [
+        "Ketchup (2/3)",
+        "Mayonnaise (1/3)",
+        "2 grosses gousses d'ail écrasées",
+        "Sel et poivre",
+        "Paprika"
+      ]
+    },
+    {
+      "group": "Pour les toppings",
+      "items": [
+        "Tomates",
+        "Cornichons",
+        "Poivrons",
+        "Salade",
+        "Oignons"
+      ]
+    },
+    {
+      "group": "Pour les steaks",
+      "items": [
+        "Viande hachée (1 steak par burger)",
+        "Ail écrasé (optionnel)",
+        "Fromage en tranches"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Dissolvez la levure dans le lait et l'eau."
+    },
+    {
+      "text": "Mettez la farine et le sel dans un grand saladier et creusez un puits au centre. Versez-y le mélange lait-eau-levure, et le beurre fondu si vous en utilisez."
+    },
+    {
+      "text": "Pétrissez jusqu'à obtenir une pâte lisse, puis divisez-la en boules (environ 8)."
+    },
+    {
+      "text": "Huilez à l'huile de tournesol le plateau et l'intérieur des cercles à buns, puis déposez une boule de pâte dans chaque cercle. L'huile évite que la pâte accroche et donne une croûte croustillante."
+    },
+    {
+      "text": "Laissez monter pendant 2 heures."
+    },
+    {
+      "text": "Préchauffez le four à 180 °C. Séparez un jaune d'œuf et étalez-le au pinceau sur les buns : il leur donne une belle couleur et sert de témoin de cuisson."
+    },
+    {
+      "text": "Saupoudrez de graines de sésame et enfournez à 180 °C pendant 20 minutes. Le bun est cuit lorsque le jaune d'œuf devient brun."
+    },
+    {
+      "text": "Préparez la sauce : mélangez 2/3 de ketchup et 1/3 de mayonnaise, ajoutez les 2 gousses d'ail écrasées, du sel, du poivre et du paprika."
+    },
+    {
+      "text": "Coupez les tomates, les cornichons, les poivrons et la salade en fines tranches. Faites revenir les oignons à la poêle et réservez-les dans un bol."
+    },
+    {
+      "text": "Cuisez les steaks sans rien ajouter (éventuellement un peu d'ail écrasé), de préférence smashés : écrasez la viande dans la poêle bien chaude pour obtenir une croûte croustillante."
+    },
+    {
+      "text": "Faites fondre le fromage sur la viande en fin de cuisson. Sinon, posez le fromage sur les buns et passez-les rapidement au micro-ondes : ça fonctionne très bien."
+    },
+    {
+      "text": "Ouvrez les buns, tartinez de sauce et garnissez de steak, de toppings et d'oignons."
+    }
+  ],
+  "tips": [
+    "Utilisez de préférence des cercles à buns : ils gardent la forme bien ronde et aident les buns à bien monter.",
+    "Le steak smashé perd un peu de jus, mais c'est compensé par les ingrédients riches en eau (tomates, salade, poivrons…) et par la sauce.",
+    "Le beurre fondu dans la pâte est optionnel : la recette fonctionne sans."
+  ],
+  "source": "Recette maison de Jonas.",
+  "images": {
+    "cover": "images/recipes/burgers-de-jonas/placeholder.svg",
+    "web": "images/recipes/burgers-de-jonas/placeholder.svg"
+  },
+  "stepCount": 12,
+  "ingredientCount": 22,
+  "translations": {
+    "en": {
+      "title": "Jonas's Burgers",
+      "description": "Fully homemade burgers: sesame buns baked in rings, a garlic-and-paprika ketchup-mayo sauce, crispy smashed patties, melted cheese and thinly sliced vegetables.",
+      "tags": [
+        "burger",
+        "homemade-bread",
+        "homemade-sauce",
+        "smash-burger",
+        "cheese",
+        "sesame",
+        "meat",
+        "main-dish",
+        "oven-baked",
+        "family-friendly"
+      ],
+      "ingredients": [
+        {
+          "group": "For the buns",
+          "items": [
+            "500 g white flour",
+            "1/2 cube fresh yeast",
+            "200 ml milk",
+            "100 ml water",
+            "Salt",
+            "50 g melted butter (optional)",
+            "Sunflower oil (for the tray and the rings)",
+            "1 egg yolk",
+            "Sesame seeds"
+          ]
+        },
+        {
+          "group": "For the sauce",
+          "items": [
+            "Ketchup (2/3)",
+            "Mayonnaise (1/3)",
+            "2 large garlic cloves, crushed",
+            "Salt and pepper",
+            "Paprika"
+          ]
+        },
+        {
+          "group": "For the toppings",
+          "items": [
+            "Tomatoes",
+            "Pickles",
+            "Bell peppers",
+            "Lettuce",
+            "Onions"
+          ]
+        },
+        {
+          "group": "For the patties",
+          "items": [
+            "Ground meat (1 patty per burger)",
+            "Crushed garlic (optional)",
+            "Cheese slices"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Dissolve the yeast in the milk and water."
+        },
+        {
+          "text": "Put the flour and salt in a large bowl and make a well in the centre. Pour in the milk-water-yeast mixture, and the melted butter if using."
+        },
+        {
+          "text": "Knead until the dough is smooth, then divide it into balls (about 8)."
+        },
+        {
+          "text": "Oil the tray and the inside of the bun rings with sunflower oil, then place a ball of dough in each ring. The oil keeps the dough from sticking and gives a crispy crust."
+        },
+        {
+          "text": "Leave to rise for 2 hours."
+        },
+        {
+          "text": "Preheat the oven to 180 °C. Separate an egg yolk and brush it over the buns: it gives them a nice colour and shows when they are done."
+        },
+        {
+          "text": "Sprinkle with sesame seeds and bake at 180 °C for 20 minutes. The buns are done when the egg yolk turns brown."
+        },
+        {
+          "text": "Make the sauce: mix 2/3 ketchup and 1/3 mayonnaise, then add the 2 crushed garlic cloves, salt, pepper and paprika."
+        },
+        {
+          "text": "Thinly slice the tomatoes, pickles, bell peppers and lettuce. Fry the onions in a pan and set them aside in a bowl."
+        },
+        {
+          "text": "Cook the patties with nothing added (a little crushed garlic if you like), ideally smashed: press the meat down hard in a very hot pan to get a crispy crust."
+        },
+        {
+          "text": "Melt the cheese on the meat at the end of cooking. Otherwise, put the cheese on the buns and give them a quick spin in the microwave: it works very well."
+        },
+        {
+          "text": "Open the buns, spread with sauce and fill with a patty, the toppings and the onions."
+        }
+      ],
+      "tips": [
+        "Bun rings are best: they keep the buns nicely round and help them rise well.",
+        "A smashed patty loses some juice, but the water-rich ingredients (tomatoes, lettuce, peppers…) and the sauce make up for it.",
+        "The melted butter in the dough is optional: the recipe works without it."
+      ]
+    },
+    "de": {
+      "title": "Jonas' Burger",
+      "description": "Burger komplett selbst gemacht: Sesam-Buns aus dem Backring, Ketchup-Mayo-Sauce mit Knoblauch und Paprika, knusprige Smash-Patties, geschmolzener Käse und fein geschnittenes Gemüse.",
+      "tags": [
+        "burger",
+        "selbstgebackenes-brot",
+        "hausgemachte-sauce",
+        "smash-burger",
+        "käse",
+        "sesam",
+        "fleisch",
+        "hauptgericht",
+        "backofen",
+        "familienfreundlich"
+      ],
+      "ingredients": [
+        {
+          "group": "Für die Buns",
+          "items": [
+            "500 g Weizenmehl",
+            "1/2 Würfel frische Hefe",
+            "200 ml Milch",
+            "100 ml Wasser",
+            "Salz",
+            "50 g geschmolzene Butter (optional)",
+            "Sonnenblumenöl (für Blech und Ringe)",
+            "1 Eigelb",
+            "Sesamsamen"
+          ]
+        },
+        {
+          "group": "Für die Sauce",
+          "items": [
+            "Ketchup (2/3)",
+            "Mayonnaise (1/3)",
+            "2 große Knoblauchzehen, gepresst",
+            "Salz und Pfeffer",
+            "Paprikapulver"
+          ]
+        },
+        {
+          "group": "Für die Toppings",
+          "items": [
+            "Tomaten",
+            "Gewürzgurken",
+            "Paprika",
+            "Salat",
+            "Zwiebeln"
+          ]
+        },
+        {
+          "group": "Für die Patties",
+          "items": [
+            "Hackfleisch (1 Patty pro Burger)",
+            "Gepresster Knoblauch (optional)",
+            "Käsescheiben"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Die Hefe in Milch und Wasser auflösen."
+        },
+        {
+          "text": "Mehl und Salz in eine große Schüssel geben und in die Mitte eine Mulde drücken. Die Milch-Wasser-Hefe-Mischung hineingießen, und die geschmolzene Butter, falls verwendet."
+        },
+        {
+          "text": "Kneten, bis der Teig glatt ist, dann in Kugeln teilen (etwa 8)."
+        },
+        {
+          "text": "Das Blech und die Innenseite der Burger-Ringe mit Sonnenblumenöl einfetten, dann in jeden Ring eine Teigkugel legen. Das Öl verhindert das Ankleben und sorgt für eine knusprige Kruste."
+        },
+        {
+          "text": "2 Stunden gehen lassen."
+        },
+        {
+          "text": "Den Ofen auf 180 °C vorheizen. Ein Eigelb abtrennen und mit einem Pinsel auf die Buns streichen: Das gibt eine schöne Farbe und zeigt, wann sie gar sind."
+        },
+        {
+          "text": "Mit Sesam bestreuen und 20 Minuten bei 180 °C backen. Die Buns sind fertig, wenn das Eigelb braun wird."
+        },
+        {
+          "text": "Die Sauce zubereiten: 2/3 Ketchup und 1/3 Mayonnaise mischen, dann die 2 gepressten Knoblauchzehen, Salz, Pfeffer und Paprikapulver dazugeben."
+        },
+        {
+          "text": "Tomaten, Gewürzgurken, Paprika und Salat in feine Scheiben schneiden. Die Zwiebeln in der Pfanne anbraten und in einer Schüssel beiseitestellen."
+        },
+        {
+          "text": "Die Patties ohne Zusätze braten (nach Belieben etwas gepressten Knoblauch), am besten gesmasht: das Fleisch in der sehr heißen Pfanne flach drücken, damit eine knusprige Kruste entsteht."
+        },
+        {
+          "text": "Den Käse gegen Ende der Garzeit auf dem Fleisch schmelzen lassen. Alternativ den Käse auf die Buns legen und kurz in die Mikrowelle geben: Das funktioniert sehr gut."
+        },
+        {
+          "text": "Die Buns aufschneiden, mit Sauce bestreichen und mit Patty, Toppings und Zwiebeln belegen."
+        }
+      ],
+      "tips": [
+        "Am besten Burger-Ringe verwenden: Sie halten die Buns schön rund und helfen ihnen, gut aufzugehen.",
+        "Ein Smash-Patty verliert etwas Saft, aber die wasserreichen Zutaten (Tomaten, Salat, Paprika…) und die Sauce gleichen das aus.",
+        "Die geschmolzene Butter im Teig ist optional: Das Rezept funktioniert auch ohne."
+      ]
+    },
+    "es": {
+      "title": "Hamburguesas de Jonas",
+      "description": "Hamburguesas totalmente caseras: panecillos de sésamo horneados en aros, salsa de kétchup y mayonesa con ajo y pimentón, carne smash bien crujiente, queso fundido y verduras en láminas finas.",
+      "tags": [
+        "hamburguesa",
+        "pan-casero",
+        "salsa-casera",
+        "smash-burger",
+        "queso",
+        "sésamo",
+        "carne",
+        "plato-principal",
+        "cocción-al-horno",
+        "familiar"
+      ],
+      "ingredients": [
+        {
+          "group": "Para los panecillos",
+          "items": [
+            "500 g de harina blanca",
+            "1/2 cubo de levadura fresca",
+            "200 ml de leche",
+            "100 ml de agua",
+            "Sal",
+            "50 g de mantequilla derretida (opcional)",
+            "Aceite de girasol (para la bandeja y los aros)",
+            "1 yema de huevo",
+            "Semillas de sésamo"
+          ]
+        },
+        {
+          "group": "Para la salsa",
+          "items": [
+            "Kétchup (2/3)",
+            "Mayonesa (1/3)",
+            "2 dientes de ajo grandes machacados",
+            "Sal y pimienta",
+            "Pimentón"
+          ]
+        },
+        {
+          "group": "Para los toppings",
+          "items": [
+            "Tomates",
+            "Pepinillos",
+            "Pimientos",
+            "Lechuga",
+            "Cebollas"
+          ]
+        },
+        {
+          "group": "Para la carne",
+          "items": [
+            "Carne picada (1 hamburguesa por persona)",
+            "Ajo machacado (opcional)",
+            "Queso en lonchas"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Disuelva la levadura en la leche y el agua."
+        },
+        {
+          "text": "Ponga la harina y la sal en un bol grande y haga un hueco en el centro. Vierta la mezcla de leche, agua y levadura, y la mantequilla derretida si la usa."
+        },
+        {
+          "text": "Amase hasta obtener una masa lisa y divídala en bolas (unas 8)."
+        },
+        {
+          "text": "Engrase con aceite de girasol la bandeja y el interior de los aros para panecillos, y coloque una bola de masa en cada aro. El aceite evita que la masa se pegue y da una corteza crujiente."
+        },
+        {
+          "text": "Deje levar durante 2 horas."
+        },
+        {
+          "text": "Precaliente el horno a 180 °C. Separe una yema de huevo y úntela con un pincel sobre los panecillos: les da un bonito color y sirve para saber cuándo están hechos."
+        },
+        {
+          "text": "Espolvoree con semillas de sésamo y hornee a 180 °C durante 20 minutos. El panecillo está hecho cuando la yema se vuelve marrón."
+        },
+        {
+          "text": "Prepare la salsa: mezcle 2/3 de kétchup y 1/3 de mayonesa, y añada los 2 dientes de ajo machacados, sal, pimienta y pimentón."
+        },
+        {
+          "text": "Corte los tomates, los pepinillos, los pimientos y la lechuga en láminas finas. Sofría las cebollas en una sartén y resérvelas en un bol."
+        },
+        {
+          "text": "Cocine la carne sin añadir nada (un poco de ajo machacado si quiere), preferiblemente smash: aplaste la carne en la sartén muy caliente para obtener una costra crujiente."
+        },
+        {
+          "text": "Funda el queso sobre la carne al final de la cocción. Si no, ponga el queso sobre los panecillos y páselos rápidamente por el microondas: funciona muy bien."
+        },
+        {
+          "text": "Abra los panecillos, úntelos con salsa y rellénelos con la carne, los toppings y las cebollas."
+        }
+      ],
+      "tips": [
+        "Use preferiblemente aros para panecillos: mantienen la forma redonda y ayudan a que suban bien.",
+        "La carne smash pierde algo de jugo, pero los ingredientes ricos en agua (tomates, lechuga, pimientos…) y la salsa lo compensan.",
+        "La mantequilla derretida en la masa es opcional: la receta funciona sin ella."
+      ]
+    }
+  }
+}
