@@ -1,10 +1,10 @@
 {
   "slug": "burgers-de-jonas",
   "title": "Burgers de Jonas",
-  "description": "Des burgers 100 % maison : buns briochés au sésame cuits dans des cercles, sauce ketchup-mayo à l'ail et au paprika, steaks smashés bien croustillants, fromage fondu et crudités en fines tranches.",
+  "description": "Des burgers 100 % maison : buns au sésame cuits dans des cercles, sauce ketchup-mayo à l'ail et au paprika, steaks smashés bien croustillants, fromage fondu et crudités en fines tranches.",
   "prepTime": 40,
   "cookTime": 25,
-  "servings": 8,
+  "servings": 6,
   "difficulty": "Moyen",
   "category": "Plats",
   "tags": [
@@ -15,6 +15,7 @@
     "fromage",
     "sésame",
     "viande",
+    "bœuf",
     "plat-principal",
     "cuisson-au-four",
     "familial"
@@ -57,9 +58,9 @@
     {
       "group": "Pour les steaks",
       "items": [
-        "Viande hachée (1 steak par burger)",
+        "Viande hachée de bœuf (1 steak par burger)",
         "Ail écrasé (optionnel)",
-        "Fromage en tranches"
+        "Fromage en tranches (n'importe lequel, typiquement du Leerdammer)"
       ]
     }
   ],
@@ -71,7 +72,7 @@
       "text": "Mettez la farine et le sel dans un grand saladier et creusez un puits au centre. Versez-y le mélange lait-eau-levure, et le beurre fondu si vous en utilisez."
     },
     {
-      "text": "Pétrissez jusqu'à obtenir une pâte lisse, puis divisez-la en boules (environ 8)."
+      "text": "Mélangez jusqu'à obtenir une pâte homogène (pas besoin de pétrir), puis divisez-la en 6 à 8 boules."
     },
     {
       "text": "Huilez à l'huile de tournesol le plateau et l'intérieur des cercles à buns, puis déposez une boule de pâte dans chaque cercle. L'huile évite que la pâte accroche et donne une croûte croustillante."
@@ -125,6 +126,7 @@
         "cheese",
         "sesame",
         "meat",
+        "beef",
         "main-dish",
         "oven-baked",
         "family-friendly"
@@ -167,9 +169,9 @@
         {
           "group": "For the patties",
           "items": [
-            "Ground meat (1 patty per burger)",
+            "Ground beef (1 patty per burger)",
             "Crushed garlic (optional)",
-            "Cheese slices"
+            "Sliced cheese (any kind, typically Leerdammer)"
           ]
         }
       ],
@@ -181,7 +183,7 @@
           "text": "Put the flour and salt in a large bowl and make a well in the centre. Pour in the milk-water-yeast mixture, and the melted butter if using."
         },
         {
-          "text": "Knead until the dough is smooth, then divide it into balls (about 8)."
+          "text": "Mix until the dough is even (no need to knead), then divide it into 6 to 8 balls."
         },
         {
           "text": "Oil the tray and the inside of the bun rings with sunflower oil, then place a ball of dough in each ring. The oil keeps the dough from sticking and gives a crispy crust."
@@ -228,6 +230,7 @@
         "käse",
         "sesam",
         "fleisch",
+        "rindfleisch",
         "hauptgericht",
         "backofen",
         "familienfreundlich"
@@ -270,9 +273,9 @@
         {
           "group": "Für die Patties",
           "items": [
-            "Hackfleisch (1 Patty pro Burger)",
+            "Rinderhackfleisch (1 Patty pro Burger)",
             "Gepresster Knoblauch (optional)",
-            "Käsescheiben"
+            "Käsescheiben (beliebig, typischerweise Leerdammer)"
           ]
         }
       ],
@@ -284,7 +287,7 @@
           "text": "Mehl und Salz in eine große Schüssel geben und in die Mitte eine Mulde drücken. Die Milch-Wasser-Hefe-Mischung hineingießen, und die geschmolzene Butter, falls verwendet."
         },
         {
-          "text": "Kneten, bis der Teig glatt ist, dann in Kugeln teilen (etwa 8)."
+          "text": "Verrühren, bis der Teig gleichmäßig ist (Kneten ist nicht nötig), dann in 6 bis 8 Kugeln teilen."
         },
         {
           "text": "Das Blech und die Innenseite der Burger-Ringe mit Sonnenblumenöl einfetten, dann in jeden Ring eine Teigkugel legen. Das Öl verhindert das Ankleben und sorgt für eine knusprige Kruste."
@@ -331,6 +334,7 @@
         "queso",
         "sésamo",
         "carne",
+        "ternera",
         "plato-principal",
         "cocción-al-horno",
         "familiar"
@@ -373,9 +377,9 @@
         {
           "group": "Para la carne",
           "items": [
-            "Carne picada (1 hamburguesa por persona)",
+            "Carne picada de ternera (1 hamburguesa por persona)",
             "Ajo machacado (opcional)",
-            "Queso en lonchas"
+            "Queso en lonchas (cualquiera, típicamente Leerdammer)"
           ]
         }
       ],
@@ -387,7 +391,7 @@
           "text": "Ponga la harina y la sal en un bol grande y haga un hueco en el centro. Vierta la mezcla de leche, agua y levadura, y la mantequilla derretida si la usa."
         },
         {
-          "text": "Amase hasta obtener una masa lisa y divídala en bolas (unas 8)."
+          "text": "Mezcle hasta obtener una masa homogénea (no hace falta amasar) y divídala en 6 a 8 bolas."
         },
         {
           "text": "Engrase con aceite de girasol la bandeja y el interior de los aros para panecillos, y coloque una bola de masa en cada aro. El aceite evita que la masa se pegue y da una corteza crujiente."
