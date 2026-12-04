@@ -1,5 +1,79 @@
 [
   {
+    "slug": "gateau-au-chocolat-de-jonas",
+    "title": "Gâteau au chocolat de Jonas",
+    "description": "Un gâteau au chocolat noir moelleux et léger grâce aux blancs montés en neige : chocolat pâtissier et beurre fondus doucement, jaunes battus avec le sucre jusqu'à mousser, puis cuisson au four.",
+    "images": {
+      "cover": "images/recipes/gateau-au-chocolat-de-jonas/placeholder.svg",
+      "web": "images/recipes/gateau-au-chocolat-de-jonas/placeholder.svg"
+    },
+    "prepTime": 25,
+    "cookTime": 40,
+    "servings": 8,
+    "difficulty": "Moyen",
+    "category": "Desserts",
+    "tags": [
+      "gâteau",
+      "chocolat",
+      "chocolat-noir",
+      "dessert",
+      "blancs-en-neige",
+      "goûter",
+      "cuisson-au-four",
+      "végétarien",
+      "familial"
+    ],
+    "stepCount": 9,
+    "ingredientCount": 9,
+    "translations": {
+      "en": {
+        "title": "Jonas's Chocolate Cake",
+        "description": "A dark chocolate cake made soft and light by whipped egg whites: baking chocolate and butter gently melted, yolks beaten with sugar until foamy, then baked in the oven.",
+        "tags": [
+          "cake",
+          "chocolate",
+          "dark-chocolate",
+          "dessert",
+          "whipped-egg-whites",
+          "snack",
+          "oven-baked",
+          "vegetarian",
+          "family-friendly"
+        ]
+      },
+      "de": {
+        "title": "Jonas' Schokoladenkuchen",
+        "description": "Ein saftiger Kuchen mit dunkler Schokolade, locker dank Eischnee: Kuvertüre und Butter sanft geschmolzen, Eigelb mit Zucker schaumig geschlagen, dann im Ofen gebacken.",
+        "tags": [
+          "kuchen",
+          "schokolade",
+          "zartbitterschokolade",
+          "dessert",
+          "eischnee",
+          "kaffee-und-kuchen",
+          "backofen",
+          "vegetarisch",
+          "familienfreundlich"
+        ]
+      },
+      "es": {
+        "title": "Bizcocho de chocolate de Jonas",
+        "description": "Un bizcocho de chocolate negro tierno y ligero gracias a las claras montadas: chocolate de repostería y mantequilla derretidos a fuego suave, yemas batidas con azúcar hasta que espumen y horneado.",
+        "tags": [
+          "bizcocho",
+          "chocolate",
+          "chocolate-negro",
+          "postre",
+          "claras-montadas",
+          "merienda",
+          "cocción-al-horno",
+          "vegetariano",
+          "familiar"
+        ]
+      }
+    }
+  },
+  {
     "slug": "pain-aux-noix-de-jonas",
     "title": "Pain aux noix de Jonas",
     "description": "Un pain aux noix maison sans pétrissage : on mélange, on verse la pâte dans un moule huilé (idéalement en fonte), on laisse monter et on enfourne. Résultat : une croûte croustillante et une mie généreuse en noix.",

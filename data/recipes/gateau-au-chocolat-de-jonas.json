@@ -1,0 +1,271 @@
+{
+  "slug": "gateau-au-chocolat-de-jonas",
+  "title": "Gâteau au chocolat de Jonas",
+  "description": "Un gâteau au chocolat noir moelleux et léger grâce aux blancs montés en neige : chocolat pâtissier et beurre fondus doucement, jaunes battus avec le sucre jusqu'à mousser, puis cuisson au four.",
+  "prepTime": 25,
+  "cookTime": 40,
+  "servings": 8,
+  "difficulty": "Moyen",
+  "category": "Desserts",
+  "tags": [
+    "gâteau",
+    "chocolat",
+    "chocolat-noir",
+    "dessert",
+    "blancs-en-neige",
+    "goûter",
+    "cuisson-au-four",
+    "végétarien",
+    "familial"
+  ],
+  "ingredients": [
+    {
+      "items": [
+        "4 gros œufs",
+        "125 g de farine",
+        "125 à 150 g de beurre",
+        "200 g de chocolat pâtissier (noir, environ 70 %)",
+        "100 à 150 g de sucre (de canne ou blanc)",
+        "10 à 20 ml d'eau",
+        "1 pincée de sel",
+        "2 pincées de levure chimique (optionnel)",
+        "Huile, beurre ou papier sulfurisé (pour le moule)"
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "text": "Faites fondre le chocolat et le beurre dans une casserole à très basse température pour ne pas brûler le chocolat. Vous pouvez aussi utiliser un bain-marie, ou le micro-ondes en faisant bien attention."
+    },
+    {
+      "text": "Pendant ce temps, séparez les jaunes des blancs."
+    },
+    {
+      "text": "Montez les blancs en neige jusqu'à ce qu'ils soient bien fermes."
+    },
+    {
+      "text": "Ajoutez le sucre aux jaunes avec un peu d'eau (10 à 20 ml) et battez jusqu'à ce que le mélange blanchisse et mousse."
+    },
+    {
+      "text": "Vérifiez que le mélange chocolat-beurre est bien homogène, puis versez-le dans les jaunes battus et mélangez au fouet."
+    },
+    {
+      "text": "Ajoutez la farine, progressivement si possible pour éviter les grumeaux, puis une pincée de sel et, si vous le souhaitez, 2 pincées de levure chimique."
+    },
+    {
+      "text": "Une fois le tout homogène, ajoutez les blancs en neige et incorporez-les délicatement au fouet ou à la spatule pour ne pas les casser."
+    },
+    {
+      "text": "Quand la préparation est homogène, versez-la dans un moule huilé, beurré ou chemisé de papier sulfurisé."
+    },
+    {
+      "text": "Enfournez dans le four préchauffé à 180 °C pendant 37 à 40 minutes."
+    }
+  ],
+  "tips": [
+    "La levure chimique est optionnelle : le gâteau monte aussi sans, grâce aux blancs en neige.",
+    "Ajoutez la farine petit à petit pour éviter les grumeaux.",
+    "Faites fondre le chocolat à feu très doux : brûlé, il devient amer et granuleux."
+  ],
+  "source": "Recette maison de Jonas.",
+  "images": {
+    "cover": "images/recipes/gateau-au-chocolat-de-jonas/placeholder.svg",
+    "web": "images/recipes/gateau-au-chocolat-de-jonas/placeholder.svg"
+  },
+  "stepCount": 9,
+  "ingredientCount": 9,
+  "translations": {
+    "en": {
+      "title": "Jonas's Chocolate Cake",
+      "description": "A dark chocolate cake made soft and light by whipped egg whites: baking chocolate and butter gently melted, yolks beaten with sugar until foamy, then baked in the oven.",
+      "tags": [
+        "cake",
+        "chocolate",
+        "dark-chocolate",
+        "dessert",
+        "whipped-egg-whites",
+        "snack",
+        "oven-baked",
+        "vegetarian",
+        "family-friendly"
+      ],
+      "ingredients": [
+        {
+          "items": [
+            "4 large eggs",
+            "125 g flour",
+            "125 to 150 g butter",
+            "200 g baking chocolate (dark, about 70%)",
+            "100 to 150 g sugar (cane or white)",
+            "10 to 20 ml water",
+            "1 pinch of salt",
+            "2 pinches of baking powder (optional)",
+            "Oil, butter or baking paper (for the tin)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Melt the chocolate and butter in a saucepan over very low heat so the chocolate doesn't burn. You can also use a bain-marie, or the microwave if you are careful."
+        },
+        {
+          "text": "Meanwhile, separate the yolks from the whites."
+        },
+        {
+          "text": "Whisk the egg whites until they form stiff peaks."
+        },
+        {
+          "text": "Add the sugar to the yolks with a little water (10 to 20 ml) and beat until the mixture turns pale and foamy."
+        },
+        {
+          "text": "Check that the chocolate-butter mixture is smooth, then pour it into the beaten yolks and whisk."
+        },
+        {
+          "text": "Add the flour, gradually if possible to avoid lumps, then a pinch of salt and, if you like, 2 pinches of baking powder."
+        },
+        {
+          "text": "Once everything is smooth, add the whipped egg whites and fold them in gently with a whisk or spatula so they don't collapse."
+        },
+        {
+          "text": "When the batter is even, pour it into a tin that has been oiled, buttered or lined with baking paper."
+        },
+        {
+          "text": "Bake in an oven preheated to 180 °C for 37 to 40 minutes."
+        }
+      ],
+      "tips": [
+        "The baking powder is optional: the cake rises without it too, thanks to the egg whites.",
+        "Add the flour little by little to avoid lumps.",
+        "Melt the chocolate over very low heat: burnt chocolate turns bitter and grainy."
+      ]
+    },
+    "de": {
+      "title": "Jonas' Schokoladenkuchen",
+      "description": "Ein saftiger Kuchen mit dunkler Schokolade, locker dank Eischnee: Kuvertüre und Butter sanft geschmolzen, Eigelb mit Zucker schaumig geschlagen, dann im Ofen gebacken.",
+      "tags": [
+        "kuchen",
+        "schokolade",
+        "zartbitterschokolade",
+        "dessert",
+        "eischnee",
+        "kaffee-und-kuchen",
+        "backofen",
+        "vegetarisch",
+        "familienfreundlich"
+      ],
+      "ingredients": [
+        {
+          "items": [
+            "4 große Eier",
+            "125 g Mehl",
+            "125 bis 150 g Butter",
+            "200 g Kuvertüre (zartbitter, etwa 70 %)",
+            "100 bis 150 g Zucker (Rohrzucker oder weiß)",
+            "10 bis 20 ml Wasser",
+            "1 Prise Salz",
+            "2 Prisen Backpulver (optional)",
+            "Öl, Butter oder Backpapier (für die Form)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Schokolade und Butter in einem Topf bei sehr niedriger Temperatur schmelzen, damit die Schokolade nicht anbrennt. Alternativ im Wasserbad oder vorsichtig in der Mikrowelle."
+        },
+        {
+          "text": "In der Zwischenzeit die Eier trennen."
+        },
+        {
+          "text": "Das Eiweiß zu festem Schnee schlagen."
+        },
+        {
+          "text": "Den Zucker mit etwas Wasser (10 bis 20 ml) zum Eigelb geben und schlagen, bis die Masse hell und schaumig ist."
+        },
+        {
+          "text": "Prüfen, dass die Schokoladen-Butter-Mischung glatt ist, dann zum geschlagenen Eigelb gießen und mit dem Schneebesen verrühren."
+        },
+        {
+          "text": "Das Mehl hinzufügen, möglichst nach und nach, damit keine Klümpchen entstehen, dann eine Prise Salz und nach Belieben 2 Prisen Backpulver."
+        },
+        {
+          "text": "Sobald alles glatt ist, den Eischnee dazugeben und vorsichtig mit dem Schneebesen oder einem Teigschaber unterheben, damit er nicht zusammenfällt."
+        },
+        {
+          "text": "Wenn der Teig gleichmäßig ist, in eine geölte, gebutterte oder mit Backpapier ausgelegte Form gießen."
+        },
+        {
+          "text": "Im auf 180 °C vorgeheizten Ofen 37 bis 40 Minuten backen."
+        }
+      ],
+      "tips": [
+        "Das Backpulver ist optional: Der Kuchen geht dank Eischnee auch ohne auf.",
+        "Das Mehl nach und nach zugeben, damit keine Klümpchen entstehen.",
+        "Die Schokolade bei sehr schwacher Hitze schmelzen: Verbrannt wird sie bitter und körnig."
+      ]
+    },
+    "es": {
+      "title": "Bizcocho de chocolate de Jonas",
+      "description": "Un bizcocho de chocolate negro tierno y ligero gracias a las claras montadas: chocolate de repostería y mantequilla derretidos a fuego suave, yemas batidas con azúcar hasta que espumen y horneado.",
+      "tags": [
+        "bizcocho",
+        "chocolate",
+        "chocolate-negro",
+        "postre",
+        "claras-montadas",
+        "merienda",
+        "cocción-al-horno",
+        "vegetariano",
+        "familiar"
+      ],
+      "ingredients": [
+        {
+          "items": [
+            "4 huevos grandes",
+            "125 g de harina",
+            "125 a 150 g de mantequilla",
+            "200 g de chocolate de repostería (negro, alrededor del 70 %)",
+            "100 a 150 g de azúcar (de caña o blanco)",
+            "10 a 20 ml de agua",
+            "1 pizca de sal",
+            "2 pizcas de levadura química (opcional)",
+            "Aceite, mantequilla o papel de horno (para el molde)"
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "text": "Derrita el chocolate y la mantequilla en un cazo a temperatura muy baja para no quemar el chocolate. También puede usar el baño maría, o el microondas con mucho cuidado."
+        },
+        {
+          "text": "Mientras tanto, separe las yemas de las claras."
+        },
+        {
+          "text": "Monte las claras a punto de nieve hasta que estén bien firmes."
+        },
+        {
+          "text": "Añada el azúcar a las yemas con un poco de agua (10 a 20 ml) y bata hasta que la mezcla blanquee y haga espuma."
+        },
+        {
+          "text": "Compruebe que la mezcla de chocolate y mantequilla sea homogénea, viértala sobre las yemas batidas y mezcle con varillas."
+        },
+        {
+          "text": "Añada la harina, poco a poco si es posible para evitar grumos, luego una pizca de sal y, si quiere, 2 pizcas de levadura química."
+        },
+        {
+          "text": "Cuando todo esté homogéneo, añada las claras montadas e incorpórelas con cuidado con las varillas o una espátula para que no se bajen."
+        },
+        {
+          "text": "Cuando la masa sea homogénea, viértala en un molde engrasado con aceite o mantequilla, o forrado con papel de horno."
+        },
+        {
+          "text": "Hornee en el horno precalentado a 180 °C durante 37 a 40 minutos."
+        }
+      ],
+      "tips": [
+        "La levadura química es opcional: el bizcocho también sube sin ella gracias a las claras montadas.",
+        "Añada la harina poco a poco para evitar grumos.",
+        "Derrita el chocolate a fuego muy suave: quemado, se vuelve amargo y granuloso."
+      ]
+    }
+  }
+}
