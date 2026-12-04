@@ -2,14 +2,14 @@
   {
     "slug": "burgers-de-jonas",
     "title": "Burgers de Jonas",
-    "description": "Des burgers 100 % maison : buns briochés au sésame cuits dans des cercles, sauce ketchup-mayo à l'ail et au paprika, steaks smashés bien croustillants, fromage fondu et crudités en fines tranches.",
+    "description": "Des burgers 100 % maison : buns au sésame cuits dans des cercles, sauce ketchup-mayo à l'ail et au paprika, steaks smashés bien croustillants, fromage fondu et crudités en fines tranches.",
     "images": {
       "cover": "images/recipes/burgers-de-jonas/placeholder.svg",
       "web": "images/recipes/burgers-de-jonas/placeholder.svg"
     },
     "prepTime": 40,
     "cookTime": 25,
-    "servings": 8,
+    "servings": 6,
     "difficulty": "Moyen",
     "category": "Plats",
     "tags": [
@@ -20,6 +20,7 @@
       "fromage",
       "sésame",
       "viande",
+      "bœuf",
       "plat-principal",
       "cuisson-au-four",
       "familial"
@@ -38,6 +39,7 @@
           "cheese",
           "sesame",
           "meat",
+          "beef",
           "main-dish",
           "oven-baked",
           "family-friendly"
@@ -54,6 +56,7 @@
           "käse",
           "sesam",
           "fleisch",
+          "rindfleisch",
           "hauptgericht",
           "backofen",
           "familienfreundlich"
@@ -70,6 +73,7 @@
           "queso",
           "sésamo",
           "carne",
+          "ternera",
           "plato-principal",
           "cocción-al-horno",
           "familiar"
